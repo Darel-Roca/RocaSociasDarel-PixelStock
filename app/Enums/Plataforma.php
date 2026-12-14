@@ -8,5 +8,5 @@ enum Plataforma: string
     case MEGADRIVE = 'MEGADRIVE';
     case GAMEBOY = 'GAMEBOY';
     case N64 = 'N64';
-    case PLAYSTATION = 'PLAYSTATION ';
+    case PLAYSTATION = 'PLAYSTATION';
 }
