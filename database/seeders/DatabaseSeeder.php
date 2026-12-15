@@ -5,7 +5,7 @@ namespace Database\Seeders;
 use App\Models\User;
 use Illuminate\Database\Console\Seeds\WithoutModelEvents;
 use Illuminate\Database\Seeder;
-
+use App\Models\Categoria;
 class DatabaseSeeder extends Seeder
 {
     use WithoutModelEvents;
@@ -18,8 +18,11 @@ class DatabaseSeeder extends Seeder
         // User::factory(10)->create();
 
         User::factory()->create([
-            'name' => 'Test User',
-            'email' => 'test@example.com',
+            'name' => 'darel',
+            'email' => 'e.drocas@ies-sabadell.cat',
+            'password' => 'super3'
         ]);
+
+        $this->call(CategoriaSeeder::class);
     }
 }
