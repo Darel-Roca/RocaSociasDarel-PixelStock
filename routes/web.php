@@ -1,5 +1,6 @@
 <?php
 
+use Illuminate\Support\Facades\Auth;
 use Illuminate\Support\Facades\Route;
 
 Route::get('/', function () {
@@ -9,7 +10,5 @@ Route::get('/', function () {
 Auth::routes();
 
 Route::get('/home', [App\Http\Controllers\HomeController::class, 'index'])->name('home');
-
-Auth::routes();
-
-Route::get('/home', [App\Http\Controllers\HomeController::class, 'index'])->name('home');
+Route::get('/productes', [App\Http\Controllers\ProducteController::class, 'index'])->name('productes.index');
+Route::get('/productes/plataforma/{plataforma}', [App\Http\Controllers\ProducteController::class, 'perPlataforma'])->name('productes.perPlataforma');
