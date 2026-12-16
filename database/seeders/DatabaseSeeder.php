@@ -6,6 +6,8 @@ use App\Models\User;
 use Illuminate\Database\Console\Seeds\WithoutModelEvents;
 use Illuminate\Database\Seeder;
 use App\Models\Categoria;
+use App\Models\Producte;
+
 class DatabaseSeeder extends Seeder
 {
     use WithoutModelEvents;
@@ -24,5 +26,6 @@ class DatabaseSeeder extends Seeder
         ]);
 
         $this->call(CategoriaSeeder::class);
+        Producte::factory(30)->create();
     }
 }

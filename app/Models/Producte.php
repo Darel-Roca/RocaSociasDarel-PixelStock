@@ -17,11 +17,11 @@ class Producte extends Model
     use HasFactory, Notifiable;
 
     protected $fillable = [
-        'id',
         'sku',
         'nom',
         'plataforma',
-        'preu_venda'
+        'preu_venda',
+        'categoria_id'
     ];
     protected function casts(): array
     {
